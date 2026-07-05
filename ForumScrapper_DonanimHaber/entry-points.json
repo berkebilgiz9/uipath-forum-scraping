@@ -1,0 +1,32 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "aa1d9f26-1822-434f-b518-e44b2bcc7f6c",
+      "type": "process",
+      "output": {
+        "type": "object",
+        "properties": {
+          "dt_Araclar": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "dt_ForumLinkler": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    },
+    {
+      "filePath": "Yedek.xaml",
+      "uniqueId": "5281335a-164d-4bf6-8801-920c3c2c77c2",
+      "type": "process"
+    }
+  ]
+}

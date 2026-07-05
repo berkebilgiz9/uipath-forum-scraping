@@ -1,0 +1,1306 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:p="http://schemas.uipath.com/workflow/activities/python" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd2="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd3="clr-namespace:System.Data;assembly=Studio.Generated.TypedDataTable10" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="dt_Araclar" Type="OutArgument(sd:DataTable)" />
+    <x:Property Name="dt_ForumLinkler" Type="OutArgument(sd:DataTable)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.CSV.Activities</x:String>
+      <x:String>UiPath.CSV</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>UiPath.Semantic.Activities</x:String>
+      <x:String>UiPath.Semantic.Activities.Models</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.Activities.System.Collections</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>System.Globalization</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>UiPath.Python</x:String>
+      <x:String>UiPath.Python.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable2</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable3</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable4</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable5</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable6</AssemblyReference>
+      <AssemblyReference>UiPath.Python</AssemblyReference>
+      <AssemblyReference>UiPath.Python.Activities</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable7</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable8</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable9</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable10</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <sap:WorkflowViewStateService.ViewState>
+    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+      <x:Boolean x:Key="ShouldExpandAll">False</x:Boolean>
+    </scg:Dictionary>
+  </sap:WorkflowViewStateService.ViewState>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1331,7775" sap2010:WorkflowViewState.IdRef="Sequence_3">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap:VirtualizedContainerService.HintSize="736,7752" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="sd:DataTable" Name="ExtractDataTable" />
+        <Variable x:TypeArguments="x:String" Name="str_AracAdi" />
+        <Variable x:TypeArguments="x:String" Name="str_Baslik" />
+        <Variable x:TypeArguments="sd:DataTable" Name="dt_Yorumlar" />
+        <Variable x:TypeArguments="x:Int32" Default="0" Name="sayac" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome DonanımHaber Forum" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="702,7669" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="7bec7b84-3c46-4f1e-90ee-ff42734449ee" Version="V2" WindowResize="Maximize">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="700,7475" sap2010:WorkflowViewState.IdRef="Sequence_48">
+              <Sequence.Variables>
+                <Variable x:TypeArguments="sd:DataTable" Name="dt_TumYorumlar" />
+                <Variable x:TypeArguments="x:String" Name="str_TemizTarih" />
+                <Variable x:TypeArguments="x:String" Name="str_TemizYorum" />
+                <Variable x:TypeArguments="x:String" Name="yorumAttr" />
+                <Variable x:TypeArguments="scg:IEnumerable(ui:UiElement)" Name="col_Tarihler" />
+                <Variable x:TypeArguments="x:Boolean" Name="exists" />
+                <Variable x:TypeArguments="p:PythonObject" Name="pyObject" />
+                <Variable x:TypeArguments="s:String[]" Name="arr_Tarihler" />
+                <Variable x:TypeArguments="x:String" Name="str_URL" />
+                <Variable x:TypeArguments="p:PythonObject" Name="pyResult" />
+                <Variable x:TypeArguments="x:String" Name="str_HamYorum" />
+                <Variable x:TypeArguments="sd:DataTable" Name="dt_Tarih" />
+                <Variable x:TypeArguments="x:Boolean" Name="bool_SonrakiVar" />
+                <Variable x:TypeArguments="x:String" Name="str_MevcutURL" />
+              </Sequence.Variables>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="666,729" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1" ShowExcelWindow="False">
+                <ueab:ExcelProcessScopeX.Body>
+                  <ActivityAction x:TypeArguments="ui:IExcelProcess">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="546,610" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" CreateNewFile="False" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="512,550" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="C:\Users\berke\OneDrive\Belgeler\UiPath\ForumScrapper_DonanimHaber\AracListesi1.xlsx">
+                        <ueab:ExcelApplicationCard.Body>
+                          <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                            <ActivityAction.Argument>
+                              <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                            </ActivityAction.Argument>
+                            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="478,254" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ueab:ReadRangeX DisplayName="Read Range" sap:VirtualizedContainerService.HintSize="444,194" sap2010:WorkflowViewState.IdRef="ReadRangeX_1" Range="[Excel.Sheet(&quot;Araçlar&quot;)]" SaveTo="[dt_Araclar]" />
+                            </Sequence>
+                          </ActivityAction>
+                        </ueab:ExcelApplicationCard.Body>
+                      </ueab:ExcelApplicationCard>
+                    </Sequence>
+                  </ActivityAction>
+                </ueab:ExcelProcessScopeX.Body>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </ueab:ExcelProcessScopeX>
+              <ui:BuildDataTable DataTable="[dt_TumYorumlar]" DisplayName="Build Data Table" sap:VirtualizedContainerService.HintSize="666,92" sap2010:WorkflowViewState.IdRef="BuildDataTable_2" TableInfo="&lt;NewDataSet&gt;&#xA;  &lt;xs:schema id=&quot;NewDataSet&quot; xmlns=&quot;&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot;&gt;&#xA;    &lt;xs:element name=&quot;NewDataSet&quot; msdata:IsDataSet=&quot;true&quot; msdata:MainDataTable=&quot;TableName&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xA;      &lt;xs:complexType&gt;&#xA;        &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xA;          &lt;xs:element name=&quot;TableName&quot;&gt;&#xA;            &lt;xs:complexType&gt;&#xA;              &lt;xs:sequence&gt;&#xA;                &lt;xs:element name=&quot;AracAdi&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Baslik&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Yorum&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;              &lt;/xs:sequence&gt;&#xA;            &lt;/xs:complexType&gt;&#xA;          &lt;/xs:element&gt;&#xA;        &lt;/xs:choice&gt;&#xA;      &lt;/xs:complexType&gt;&#xA;    &lt;/xs:element&gt;&#xA;  &lt;/xs:schema&gt;&#xA;&lt;/NewDataSet&gt;" />
+              <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="666,57" sap2010:WorkflowViewState.IdRef="CommentOut_13">
+                <ui:CommentOut.Body>
+                  <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,108" sap2010:WorkflowViewState.IdRef="Sequence_61">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:AppendWriteCsvFile PathResource="{x:Null}" AddHeaders="True" CsvAction="Write" DataTable="[dt_TumYorumlar]" Delimitator="Semicolon" DelimitatorForViewModel="Semicolon" DisplayName="Write CSV" FilePath="C:/Users/berke/Documents/UiPath/ForumScrapper_DonanimHaber/DonanimHaber_Yorumlar.csv" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="AppendWriteCsvFile_2" ShouldQuote="True">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </ui:AppendWriteCsvFile>
+                  </Sequence>
+                </ui:CommentOut.Body>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </ui:CommentOut>
+              <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt_Araclar]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="666,6489" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+                <ui:ForEachRow.Body>
+                  <ActivityAction x:TypeArguments="sd:DataRow">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="664,6307" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                      <Sequence.Variables>
+                        <Variable x:TypeArguments="x:Int32" Default="0" Name="int_Index" />
+                      </Sequence.Variables>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <Assign sap:VirtualizedContainerService.HintSize="630,175" sap2010:WorkflowViewState.IdRef="Assign_3">
+                        <Assign.To>
+                          <OutArgument x:TypeArguments="x:String">[str_AracAdi]</OutArgument>
+                        </Assign.To>
+                        <Assign.Value>
+                          <InArgument x:TypeArguments="x:String">[CurrentRow("AracAdi").ToString]</InArgument>
+                        </Assign.Value>
+                      </Assign>
+                      <If Condition="[str_AracAdi.Contains(&quot;Volkswagen&quot;)]" sap:VirtualizedContainerService.HintSize="630,57" sap2010:WorkflowViewState.IdRef="If_2">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <If.Then>
+                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,226" sap2010:WorkflowViewState.IdRef="Sequence_25">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Assign sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_4">
+                              <Assign.To>
+                                <OutArgument x:TypeArguments="x:String">[str_AracAdi]</OutArgument>
+                              </Assign.To>
+                              <Assign.Value>
+                                <InArgument x:TypeArguments="x:String">[str_AracAdi.Replace("Volkswagen", "Vw")]</InArgument>
+                              </Assign.Value>
+                            </Assign>
+                          </Sequence>
+                        </If.Then>
+                        <If.Else>
+                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_26">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </Sequence>
+                        </If.Else>
+                      </If>
+                      <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="630,123" sap2010:WorkflowViewState.IdRef="Delay_5">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Delay>
+                      <ui:TypeInto AlterIfDisabled="{x:Null}" ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" DelayBetweenKeys="500" DisplayName="Type Into 'INPUT  search-text-input'" EmptyField="True" sap:VirtualizedContainerService.HintSize="630,188" sap2010:WorkflowViewState.IdRef="TypeInto_1" Text="[str_AracAdi.Split(&quot; &quot;c)(0)]">
+                        <ui:TypeInto.Target>
+                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="adf43dfc-f748-4fab-81cb-6a309638c606" InformativeScreenshot="d44ef76820253ea935674753c419246a" Selector="&lt;webctrl id='forumaramaTxt' tag='INPUT' /&gt;">
+                            <ui:Target.TimeoutMS>
+                              <InArgument x:TypeArguments="x:Int32" />
+                            </ui:Target.TimeoutMS>
+                            <ui:Target.WaitForReady>
+                              <InArgument x:TypeArguments="ui:WaitForReady" />
+                            </ui:Target.WaitForReady>
+                          </ui:Target>
+                        </ui:TypeInto.Target>
+                      </ui:TypeInto>
+                      <Delay Duration="00:00:07" sap:VirtualizedContainerService.HintSize="630,123" sap2010:WorkflowViewState.IdRef="Delay_6">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Delay>
+                      <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey 'INPUT  forumaramaTxt'" sap:VirtualizedContainerService.HintSize="630,187" sap2010:WorkflowViewState.IdRef="SendHotkey_2" Key="enter" KeyModifiers="None" SpecialKey="True">
+                        <ui:SendHotkey.Target>
+                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="ae25b8b9-2eaa-43ac-9d56-0042b5c2f4d7" InformativeScreenshot="8c35277cea24b2514446665a3c95c210" Selector="&lt;webctrl id='forumaramaTxt' tag='INPUT' /&gt;">
+                            <ui:Target.TimeoutMS>
+                              <InArgument x:TypeArguments="x:Int32" />
+                            </ui:Target.TimeoutMS>
+                            <ui:Target.WaitForReady>
+                              <InArgument x:TypeArguments="ui:WaitForReady" />
+                            </ui:Target.WaitForReady>
+                          </ui:Target>
+                        </ui:SendHotkey.Target>
+                      </ui:SendHotkey>
+                      <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[dt_ForumLinkler]" DisplayName="Extract Table Data 'Reklam: Seçili spigen a…'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Baslik'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='BaslikUrl'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;true&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='fulltext' name2='Column1' attr2='href'&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='a' idx='2' /&gt;&lt;webctrl tag='h3' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="630,143" sap2010:WorkflowViewState.IdRef="NExtractData_2" InteractionMode="DebuggerApi" LimitExtractionTo="None" MaximumResults="3" ScopeIdentifier="7bec7b84-3c46-4f1e-90ee-ff42734449ee" Timeout="10" Version="V5">
+                        <uix:NExtractData.Target>
+                          <uix:TargetAnchorable BrowserURL="https://forum.donanimhaber.com/fiat--f341" DesignTimeRectangle="56, 405, 1599, 862" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='kl-icerik' parentid='topic-list-context-0' tag='DIV' /&gt;" Guid="547902b6-6da9-4cea-9c04-b634756a5c50" InformativeScreenshot="525c9ffb45a91c302f40f545ac9cba0a.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Fiat Forumları | DonanımHaber Forum' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                        </uix:NExtractData.Target>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </uix:NExtractData>
+                      <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="630,305" sap2010:WorkflowViewState.IdRef="CommentOut_15">
+                        <ui:CommentOut.Body>
+                          <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,194" sap2010:WorkflowViewState.IdRef="Sequence_67">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <uix:NExtractData AppendResults="False" ContinueOnError="False" DataTable="[dt_ForumLinkler]" DisplayName="Extract Table Data" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Baslik'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='BaslikUrl'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;true&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataNextLink' /&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='fulltext' name2='Column1' attr2='href'&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='a' idx='2' /&gt;&lt;webctrl tag='h3' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,134" sap2010:WorkflowViewState.IdRef="NExtractData_3" InteractionMode="DebuggerApi" LimitExtractionTo="None" MaximumResults="3" ScopeIdentifier="7bec7b84-3c46-4f1e-90ee-ff42734449ee" Timeout="10" Version="V5">
+                              <uix:NExtractData.NextLink>
+                                <uix:TargetAnchorable BrowserURL="forum.donanimhaber.com/fiat--f341" CVScreenId="3d67e48d-606a-4be7-8bb3-0efc685b17c1" CvElementArea="1776, 169, 60, 18" CvType="InputBox" DesignTimeRectangle="1778, 171, 58, 15" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='sonraki ' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='sonraki ' tag='A' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='sonraki' /&gt;" Guid="34cb3622-c772-4ee4-b569-f1769cfe1d1c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='* | DonanımHaber Forum' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                  <uix:TargetAnchorable.PointOffset>
+                                    <uix:PointOffset X="0" Y="0" />
+                                  </uix:TargetAnchorable.PointOffset>
+                                </uix:TargetAnchorable>
+                              </uix:NExtractData.NextLink>
+                              <uix:NExtractData.Target>
+                                <uix:TargetAnchorable BrowserURL="https://forum.donanimhaber.com/fiat--f341" DesignTimeRectangle="61, 226, 1611, 727" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='kl-icerik' parentid='topic-list-context-0' tag='DIV' /&gt;" Guid="a8a859fa-124a-482f-9a51-51b0b6e3b23e" InformativeScreenshot="525c9ffb45a91c302f40f545ac9cba0a.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='* | DonanımHaber Forum' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                              </uix:NExtractData.Target>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </uix:NExtractData>
+                          </Sequence>
+                        </ui:CommentOut.Body>
+                      </ui:CommentOut>
+                      <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="[int_Index]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="630,4775" sap2010:WorkflowViewState.IdRef="ForEachRow_3">
+                        <ui:ForEachRow.Body>
+                          <ActivityAction x:TypeArguments="sd:DataRow">
+                            <ActivityAction.Argument>
+                              <DelegateInArgument x:TypeArguments="sd:DataRow" Name="Row" />
+                            </ActivityAction.Argument>
+                            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="628,4593" sap2010:WorkflowViewState.IdRef="Sequence_22">
+                              <Sequence.Variables>
+                                <Variable x:TypeArguments="x:Boolean" Name="exists2" />
+                                <Variable x:TypeArguments="x:String" Name="str_GuncelBaslik" />
+                              </Sequence.Variables>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <Assign DisplayName="str_Baslik" sap:VirtualizedContainerService.HintSize="594,57" sap2010:WorkflowViewState.IdRef="Assign_5">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:String">[str_Baslik]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:String">
+                                    <VisualBasicValue x:TypeArguments="x:String" ExpressionText="Row(&quot;Baslik&quot;).toString" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_1" />
+                                  </InArgument>
+                                </Assign.Value>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Assign>
+                              <Assign DisplayName="str_URL" sap:VirtualizedContainerService.HintSize="594,57" sap2010:WorkflowViewState.IdRef="Assign_12">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:String">[str_URL]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:String">[Row("BaslikUrl").ToString]</InArgument>
+                                </Assign.Value>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Assign>
+                              <Assign DisplayName="str_GuncelBaslik" sap:VirtualizedContainerService.HintSize="594,57" sap2010:WorkflowViewState.IdRef="Assign_21">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:String">[str_GuncelBaslik]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:String">[Row("Baslik").ToString.ToLower]</InArgument>
+                                </Assign.Value>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Assign>
+                              <If Condition="[Row(&quot;Baslik&quot;).ToString.ToLower.Contains(str_AracAdi.ToLower)]" sap:VirtualizedContainerService.HintSize="594,4314" sap2010:WorkflowViewState.IdRef="If_1">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <If.Then>
+                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="592,4067" sap2010:WorkflowViewState.IdRef="Sequence_24">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <uix:NGoToUrl DisplayName="Go To URL - " sap:VirtualizedContainerService.HintSize="558,123" sap2010:WorkflowViewState.IdRef="NGoToUrl_2" ScopeIdentifier="7bec7b84-3c46-4f1e-90ee-ff42734449ee" Url="[Row(&quot;BaslikUrl&quot;).ToString]" Version="V5">
+                                      <uix:NGoToUrl.DelayAfter>
+                                        <InArgument x:TypeArguments="x:Double" />
+                                      </uix:NGoToUrl.DelayAfter>
+                                      <uix:NGoToUrl.DelayBefore>
+                                        <InArgument x:TypeArguments="x:Double" />
+                                      </uix:NGoToUrl.DelayBefore>
+                                      <uix:NGoToUrl.InUiElement>
+                                        <InArgument x:TypeArguments="ui:UiElement" />
+                                      </uix:NGoToUrl.InUiElement>
+                                      <uix:NGoToUrl.Timeout>
+                                        <InArgument x:TypeArguments="x:Double" />
+                                      </uix:NGoToUrl.Timeout>
+                                    </uix:NGoToUrl>
+                                    <ui:UiElementExists DisplayName="Element Exists 'DIV'" Exists="[exists2]" sap:VirtualizedContainerService.HintSize="558,139" sap2010:WorkflowViewState.IdRef="UiElementExists_3">
+                                      <ui:UiElementExists.Target>
+                                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="976e1780-6c8d-43e8-a17a-34d956631843" InformativeScreenshot="1a0841e39583fd4c85157d4e5c860a7f" Selector="&lt;webctrl class='cookie-kutu' tag='DIV' /&gt;" TimeoutMS="2000">
+                                          <ui:Target.WaitForReady>
+                                            <InArgument x:TypeArguments="ui:WaitForReady" />
+                                          </ui:Target.WaitForReady>
+                                        </ui:Target>
+                                      </ui:UiElementExists.Target>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:UiElementExists>
+                                    <If Condition="[exists2]" sap:VirtualizedContainerService.HintSize="558,419" sap2010:WorkflowViewState.IdRef="If_8">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <If.Then>
+                                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,190" sap2010:WorkflowViewState.IdRef="Sequence_62">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'IMG'" sap:VirtualizedContainerService.HintSize="416,130" sap2010:WorkflowViewState.IdRef="Click_3" KeyModifiers="None" MouseButton="BTN_LEFT" SimulateClick="True">
+                                            <ui:Click.CursorPosition>
+                                              <ui:CursorPosition Position="Center">
+                                                <ui:CursorPosition.OffsetX>
+                                                  <InArgument x:TypeArguments="x:Int32" />
+                                                </ui:CursorPosition.OffsetX>
+                                                <ui:CursorPosition.OffsetY>
+                                                  <InArgument x:TypeArguments="x:Int32" />
+                                                </ui:CursorPosition.OffsetY>
+                                              </ui:CursorPosition>
+                                            </ui:Click.CursorPosition>
+                                            <ui:Click.Target>
+                                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="08c5ac34-2b87-4769-bdc3-0b5b4dc75e56" InformativeScreenshot="9fe45803a24c95209421af0dd19b2fc1" Selector="&lt;webctrl class='carpi' tag='IMG' /&gt;" WaitForReady="INTERACTIVE">
+                                                <ui:Target.TimeoutMS>
+                                                  <InArgument x:TypeArguments="x:Int32" />
+                                                </ui:Target.TimeoutMS>
+                                              </ui:Target>
+                                            </ui:Click.Target>
+                                          </ui:Click>
+                                        </Sequence>
+                                      </If.Then>
+                                      <If.Else>
+                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_63">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </Sequence>
+                                      </If.Else>
+                                    </If>
+                                    <Assign sap:VirtualizedContainerService.HintSize="558,175" sap2010:WorkflowViewState.IdRef="Assign_15">
+                                      <Assign.To>
+                                        <OutArgument x:TypeArguments="x:Boolean">[bool_SonrakiVar]</OutArgument>
+                                      </Assign.To>
+                                      <Assign.Value>
+                                        <InArgument x:TypeArguments="x:Boolean">[true]</InArgument>
+                                      </Assign.Value>
+                                    </Assign>
+                                    <ui:UiElementExists DisplayName="Element Exists 'DIV'" Exists="[exists]" sap:VirtualizedContainerService.HintSize="558,139" sap2010:WorkflowViewState.IdRef="UiElementExists_1">
+                                      <ui:UiElementExists.Target>
+                                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="7dbfc25c-042f-4c89-b467-c2f898150a5d" InformativeScreenshot="d2db9d78d1e51a2594132bad3620cdcb" Selector="&lt;webctrl parentid='subscriptionSuggestionPopup' tag='DIV' /&gt;" TimeoutMS="2000">
+                                          <ui:Target.WaitForReady>
+                                            <InArgument x:TypeArguments="ui:WaitForReady" />
+                                          </ui:Target.WaitForReady>
+                                        </ui:Target>
+                                      </ui:UiElementExists.Target>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:UiElementExists>
+                                    <If Condition="[exists]" sap:VirtualizedContainerService.HintSize="558,419" sap2010:WorkflowViewState.IdRef="If_6">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <If.Then>
+                                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,190" sap2010:WorkflowViewState.IdRef="Sequence_44">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'DIV'" sap:VirtualizedContainerService.HintSize="416,130" sap2010:WorkflowViewState.IdRef="Click_1" KeyModifiers="None" MouseButton="BTN_LEFT" SimulateClick="True">
+                                            <ui:Click.CursorPosition>
+                                              <ui:CursorPosition Position="Center">
+                                                <ui:CursorPosition.OffsetX>
+                                                  <InArgument x:TypeArguments="x:Int32" />
+                                                </ui:CursorPosition.OffsetX>
+                                                <ui:CursorPosition.OffsetY>
+                                                  <InArgument x:TypeArguments="x:Int32" />
+                                                </ui:CursorPosition.OffsetY>
+                                              </ui:CursorPosition>
+                                            </ui:Click.CursorPosition>
+                                            <ui:Click.Target>
+                                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="49e42165-2dfb-4c52-b9bb-7d90514c0c1a" InformativeScreenshot="df5700059a13e36066738764dd4fc51f" Selector="&lt;webctrl aaname='Sonra Hatırlat' parentid='subscriptionSuggestionPopup' tag='DIV' /&gt;" WaitForReady="INTERACTIVE">
+                                                <ui:Target.TimeoutMS>
+                                                  <InArgument x:TypeArguments="x:Int32" />
+                                                </ui:Target.TimeoutMS>
+                                              </ui:Target>
+                                            </ui:Click.Target>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </ui:Click>
+                                        </Sequence>
+                                      </If.Then>
+                                      <If.Else>
+                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_45">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </Sequence>
+                                      </If.Else>
+                                    </If>
+                                    <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="[bool_SonrakiVar = true]" DisplayName="While" sap:VirtualizedContainerService.HintSize="558,2488" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
+                                      <ui:InterruptibleWhile.Body>
+                                        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="556,2357" sap2010:WorkflowViewState.IdRef="Sequence_54">
+                                          <Sequence.Variables>
+                                            <Variable x:TypeArguments="x:Boolean" Name="exists1" />
+                                          </Sequence.Variables>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="522,175" sap2010:WorkflowViewState.IdRef="LogMessage_5" Message="[str_URL]" />
+                                          <p:PythonScope OperationTimeout="{x:Null}" DisplayName="Python Scope" sap:VirtualizedContainerService.HintSize="522,635" sap2010:WorkflowViewState.IdRef="PythonScope_2" LibraryPath="C:\Users\berke\AppData\Local\Programs\Python\Python310\python310.dll" Path="C:\Users\berke\AppData\Local\Programs\Python\Python310" Version="Python &gt;=3.10" WorkingFolder="C:\Users\berke\OneDrive\Belgeler\UiPath\ForumScrapper_DonanimHaber">
+                                            <p:PythonScope.Body>
+                                              <ActivityAction x:TypeArguments="x:Object">
+                                                <ActivityAction.Argument>
+                                                  <DelegateInArgument x:TypeArguments="x:Object" Name="PythonEngineSessionProperty" />
+                                                </ActivityAction.Argument>
+                                                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,401" sap2010:WorkflowViewState.IdRef="Sequence_1">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <p:LoadScript Code="{x:Null}" DisplayName="Load Python Script" sap:VirtualizedContainerService.HintSize="416,227" sap2010:WorkflowViewState.IdRef="LoadScript_1" Result="[pyObject]" ScriptFile="C:\Users\berke\OneDrive\Belgeler\UiPath\ForumScrapper_DonanimHaber\donanimhaber_scrapper.py" />
+                                                  <p:InvokeMethod DisplayName="Invoke Python Method" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="InvokeMethod_2" Instance="[pyObject]" Name="forum_verilerini_kaydet" Parameters="[New Object() {str_URL, &quot;C:/Users/berke/Documents/UiPath/ForumScrapper_DonanimHaber/DonanimHaber_Yorumlar.csv&quot;, CurrentRow(&quot;AracAdi&quot;).ToString, str_Baslik}]" Result="[pyResult]" />
+                                                </Sequence>
+                                              </ActivityAction>
+                                            </p:PythonScope.Body>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </p:PythonScope>
+                                          <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="522,57" sap2010:WorkflowViewState.IdRef="CommentOut_12">
+                                            <ui:CommentOut.Body>
+                                              <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="484,419" sap2010:WorkflowViewState.IdRef="Sequence_60">
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                                <Sequence sap:VirtualizedContainerService.HintSize="450,359" sap2010:WorkflowViewState.IdRef="Sequence_59">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <ui:FindChildren Children="[col_Tarihler]" DisplayName="Find Children 'DIV'" Filter="&lt;webctrl tag='ARTICLE' /&gt;" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="FindChildren_3" Scope="FIND_DESCENDANTS">
+                                                    <ui:FindChildren.Target>
+                                                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="95c64f0a-87e0-4bae-bd1a-c96286d3bfe3" InformativeScreenshot="baaab8e2c4346d693c856de508a4099d" Selector="&lt;webctrl css-selector='body&amp;gt;main&amp;gt;div&amp;gt;div' tag='DIV' /&gt;">
+                                                        <ui:Target.TimeoutMS>
+                                                          <InArgument x:TypeArguments="x:Int32" />
+                                                        </ui:Target.TimeoutMS>
+                                                        <ui:Target.WaitForReady>
+                                                          <InArgument x:TypeArguments="ui:WaitForReady" />
+                                                        </ui:Target.WaitForReady>
+                                                      </ui:Target>
+                                                    </ui:FindChildren.Target>
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </ui:FindChildren>
+                                                  <ui:ForEach x:TypeArguments="ui:UiElement" CurrentIndex="{x:Null}" DisplayName="For Each currentUiElement" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="ForEach`1_2" Values="[col_Tarihler]">
+                                                    <ui:ForEach.Body>
+                                                      <ActivityAction x:TypeArguments="ui:UiElement">
+                                                        <ActivityAction.Argument>
+                                                          <DelegateInArgument x:TypeArguments="ui:UiElement" Name="currentUiElement" />
+                                                        </ActivityAction.Argument>
+                                                        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,238" sap2010:WorkflowViewState.IdRef="Sequence_58">
+                                                          <Sequence.Variables>
+                                                            <Variable x:TypeArguments="x:String" Name="str_HamTarih" />
+                                                          </Sequence.Variables>
+                                                          <sap:WorkflowViewStateService.ViewState>
+                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                            </scg:Dictionary>
+                                                          </sap:WorkflowViewStateService.ViewState>
+                                                          <uix:NGetAttributeGeneric x:TypeArguments="x:String" Attribute="datetime" DisplayName="Get Attribute" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,61" sap2010:WorkflowViewState.IdRef="NGetAttributeGeneric`1_3" InUiElement="[currentUiElement]" Result="[str_HamTarih]" ScopeIdentifier="7bec7b84-3c46-4f1e-90ee-ff42734449ee" Version="V5">
+                                                            <uix:NGetAttributeGeneric.Target>
+                                                              <uix:TargetAnchorable DesignTimeRectangle="0, 0, 0, 0" FullSelectorArgument="&lt;webctrl tag='TIME' /&gt;" Guid="b6f4b551-d209-4ad5-a26c-ccdde366913b" SearchSteps="Selector" Version="V6" />
+                                                            </uix:NGetAttributeGeneric.Target>
+                                                            <sap:WorkflowViewStateService.ViewState>
+                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                              </scg:Dictionary>
+                                                            </sap:WorkflowViewStateService.ViewState>
+                                                          </uix:NGetAttributeGeneric>
+                                                          <Assign sap:VirtualizedContainerService.HintSize="416,61" sap2010:WorkflowViewState.IdRef="Assign_20">
+                                                            <Assign.To>
+                                                              <OutArgument x:TypeArguments="x:String">[str_HamTarih]</OutArgument>
+                                                            </Assign.To>
+                                                            <Assign.Value>
+                                                              <InArgument x:TypeArguments="x:String" xml:space="preserve">[If(Not String.IsNullOrWhiteSpace(str_HamTarih) AndAlso str_HamTarih.Contains(":"), 
+    DateTime.ParseExact( 
+        str_HamTarih.Replace("Bugün", DateTime.Now.ToString("d MMMM yyyy")).Replace("Dün", DateTime.Now.AddDays(-1).ToString("d MMMM yyyy")).Trim(), 
+        "d MMMM yyyy HH:mm:ss", 
+        New System.Globalization.CultureInfo("tr-TR") 
+    ).ToString("dd.MM.yyyy"), 
+    "01.01.2000"
+)]</InArgument>
+                                                            </Assign.Value>
+                                                            <sap:WorkflowViewStateService.ViewState>
+                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                              </scg:Dictionary>
+                                                            </sap:WorkflowViewStateService.ViewState>
+                                                          </Assign>
+                                                          <uix:NGetText DisplayName="Get Text" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,52" sap2010:WorkflowViewState.IdRef="NGetText_2" InUiElement="[currentUiElement]" ScopeIdentifier="7bec7b84-3c46-4f1e-90ee-ff42734449ee" TextString="[str_HamYorum]" Version="V5">
+                                                            <uix:NGetText.Target>
+                                                              <uix:TargetAnchorable DesignTimeRectangle="0, 0, 0, 0" Guid="a187cc74-da2f-4ef1-91a1-0092d9691d36" SearchSteps="Selector" Version="V6">
+                                                                <uix:TargetAnchorable.FullSelectorArgument>
+                                                                  <InArgument x:TypeArguments="x:String">
+                                                                    <Literal x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="Literal`1_2">&lt;webctrl class='icerik' tag='DIV' /&gt;</Literal>
+                                                                  </InArgument>
+                                                                </uix:TargetAnchorable.FullSelectorArgument>
+                                                              </uix:TargetAnchorable>
+                                                            </uix:NGetText.Target>
+                                                            <sap:WorkflowViewStateService.ViewState>
+                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                              </scg:Dictionary>
+                                                            </sap:WorkflowViewStateService.ViewState>
+                                                          </uix:NGetText>
+                                                        </Sequence>
+                                                      </ActivityAction>
+                                                    </ui:ForEach.Body>
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </ui:ForEach>
+                                                  <uix:NExtractDataGeneric x:TypeArguments="sd3:DataTable10" ContinueOnError="True" DisplayName="Extract Table Data 'UL(4)'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Tarih'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='li' /&gt;&lt;webctrl tag='article' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='aside' idx='1' /&gt;&lt;webctrl tag='span' idx='1' /&gt;&lt;webctrl tag='span' idx='1' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;webctrl tag='time' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" ExtractedData="[dt_Tarih]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="NExtractDataGeneric`1_4" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="7bec7b84-3c46-4f1e-90ee-ff42734449ee" Version="V5">
+                                                    <uix:NExtractDataGeneric.Target>
+                                                      <uix:TargetAnchorable BrowserURL="https://forum.donanimhaber.com/fiat-egea-cross-ana-konu--147477748" DesignTimeRectangle="56, -5952, 1599, 7112" ElementType="List" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;section&amp;gt;ul' tag='UL' /&gt;" Guid="562aa95b-d8d4-4a2b-87cb-9d00893df681" InformativeScreenshot="8180db3fd595f8c23b9c3a80df3862e9.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='* | DonanımHaber Forum *' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                    </uix:NExtractDataGeneric.Target>
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </uix:NExtractDataGeneric>
+                                                  <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt_Tarih]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="ForEachRow_6">
+                                                    <ui:ForEachRow.Body>
+                                                      <ActivityAction x:TypeArguments="sd:DataRow">
+                                                        <ActivityAction.Argument>
+                                                          <DelegateInArgument x:TypeArguments="sd:DataRow" Name="tarihRow" />
+                                                        </ActivityAction.Argument>
+                                                        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,234" sap2010:WorkflowViewState.IdRef="Sequence_57">
+                                                          <sap:WorkflowViewStateService.ViewState>
+                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                            </scg:Dictionary>
+                                                          </sap:WorkflowViewStateService.ViewState>
+                                                          <Assign sap:VirtualizedContainerService.HintSize="416,170" sap2010:WorkflowViewState.IdRef="Assign_18">
+                                                            <Assign.To>
+                                                              <OutArgument x:TypeArguments="x:Object">[tarihRow(0)]</OutArgument>
+                                                            </Assign.To>
+                                                            <Assign.Value>
+                                                              <InArgument x:TypeArguments="x:Object">[DateTime.ParseExact(tarihRow(0).ToString.Replace("Bugün", DateTime.Now.ToString("d MMMM yyyy")).Replace("Dün", DateTime.Now.AddDays(-1).ToString("d MMMM yyyy")), "d MMMM yyyy HH:mm:ss", New System.Globalization.CultureInfo("tr-TR")).ToString("dd.MM.yyyy")]</InArgument>
+                                                            </Assign.Value>
+                                                          </Assign>
+                                                        </Sequence>
+                                                      </ActivityAction>
+                                                    </ui:ForEachRow.Body>
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </ui:ForEachRow>
+                                                  <Assign sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="Assign_19">
+                                                    <Assign.To>
+                                                      <OutArgument x:TypeArguments="s:String[]">[arr_Tarihler]</OutArgument>
+                                                    </Assign.To>
+                                                    <Assign.Value>
+                                                      <InArgument x:TypeArguments="s:String[]">[dt_Tarih.AsEnumerable().Select(Function(r) r("Tarih").ToString).ToArray()]</InArgument>
+                                                    </Assign.Value>
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </Assign>
+                                                </Sequence>
+                                              </Sequence>
+                                            </ui:CommentOut.Body>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </ui:CommentOut>
+                                          <ui:UiElementExists DisplayName="Element Exists 'A  /yeni-fiat-egea-ana-...'" Exists="[exists1]" sap:VirtualizedContainerService.HintSize="522,139" sap2010:WorkflowViewState.IdRef="UiElementExists_2">
+                                            <ui:UiElementExists.Target>
+                                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="7ed42e7b-e304-454e-8d11-e2166425644e" InformativeScreenshot="63a7a421c8423a494d3a4618dff25f44" TimeoutMS="5000">
+                                                <ui:Target.Selector>
+                                                  <InArgument x:TypeArguments="x:String">
+                                                    <Literal x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="Literal`1_1">&lt;webctrl aaname='sonraki ' tag='A' /&gt;</Literal>
+                                                  </InArgument>
+                                                </ui:Target.Selector>
+                                                <ui:Target.WaitForReady>
+                                                  <InArgument x:TypeArguments="ui:WaitForReady" />
+                                                </ui:Target.WaitForReady>
+                                              </ui:Target>
+                                            </ui:UiElementExists.Target>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </ui:UiElementExists>
+                                          <uix:NGetUrl CurrentUrl="[str_URL]" DisplayName="Get URL" sap:VirtualizedContainerService.HintSize="522,57" sap2010:WorkflowViewState.IdRef="NGetUrl_4" ScopeIdentifier="7bec7b84-3c46-4f1e-90ee-ff42734449ee" Version="V5" WaitForReady="[UiPath.UIAutomationNext.Enums.NWaitForReady.Interactive]" />
+                                          <Assign sap:VirtualizedContainerService.HintSize="522,175" sap2010:WorkflowViewState.IdRef="Assign_22">
+                                            <Assign.To>
+                                              <OutArgument x:TypeArguments="x:Boolean">[bool_SonrakiVar]</OutArgument>
+                                            </Assign.To>
+                                            <Assign.Value>
+                                              <InArgument x:TypeArguments="x:Boolean">[False]</InArgument>
+                                            </Assign.Value>
+                                          </Assign>
+                                          <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="522,1059" sap2010:WorkflowViewState.IdRef="CommentOut_17">
+                                            <ui:CommentOut.Body>
+                                              <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="486,957" sap2010:WorkflowViewState.IdRef="Sequence_68">
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                                <If Condition="[exists1]" sap:VirtualizedContainerService.HintSize="452,897" sap2010:WorkflowViewState.IdRef="If_7">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <If.Then>
+                                                    <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,541" sap2010:WorkflowViewState.IdRef="Sequence_55">
+                                                      <Sequence.Variables>
+                                                        <Variable x:TypeArguments="x:Boolean" Name="exists1" />
+                                                        <Variable x:TypeArguments="x:String" Name="str_SonrakiSayfaLink" />
+                                                      </Sequence.Variables>
+                                                      <sap:WorkflowViewStateService.ViewState>
+                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                        </scg:Dictionary>
+                                                      </sap:WorkflowViewStateService.ViewState>
+                                                      <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="CommentOut_14">
+                                                        <ui:CommentOut.Body>
+                                                          <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,190" sap2010:WorkflowViewState.IdRef="Sequence_66">
+                                                            <sap:WorkflowViewStateService.ViewState>
+                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                              </scg:Dictionary>
+                                                            </sap:WorkflowViewStateService.ViewState>
+                                                            <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" ClickType="CLICK_SINGLE" ContinueOnError="True" DisplayName="Click 'A  /yeni-fiat-egea-ana-...'" sap:VirtualizedContainerService.HintSize="416,130" sap2010:WorkflowViewState.IdRef="Click_2" KeyModifiers="None" MouseButton="BTN_LEFT" SimulateClick="True">
+                                                              <ui:Click.CursorPosition>
+                                                                <ui:CursorPosition Position="Center">
+                                                                  <ui:CursorPosition.OffsetX>
+                                                                    <InArgument x:TypeArguments="x:Int32" />
+                                                                  </ui:CursorPosition.OffsetX>
+                                                                  <ui:CursorPosition.OffsetY>
+                                                                    <InArgument x:TypeArguments="x:Int32" />
+                                                                  </ui:CursorPosition.OffsetY>
+                                                                </ui:CursorPosition>
+                                                              </ui:Click.CursorPosition>
+                                                              <ui:Click.Target>
+                                                                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="cef62648-b29b-473b-9516-b05208ac4152" InformativeScreenshot="bc213508481f636c18f7ee80345cddc8" Selector="&lt;webctrl aaname='sonraki ' tag='A' /&gt;">
+                                                                  <ui:Target.TimeoutMS>
+                                                                    <InArgument x:TypeArguments="x:Int32" />
+                                                                  </ui:Target.TimeoutMS>
+                                                                  <ui:Target.WaitForReady>
+                                                                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                                                                  </ui:Target.WaitForReady>
+                                                                </ui:Target>
+                                                              </ui:Click.Target>
+                                                            </ui:Click>
+                                                          </Sequence>
+                                                        </ui:CommentOut.Body>
+                                                        <sap:WorkflowViewStateService.ViewState>
+                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                          </scg:Dictionary>
+                                                        </sap:WorkflowViewStateService.ViewState>
+                                                      </ui:CommentOut>
+                                                      <uix:NGetAttributeGeneric x:TypeArguments="x:String" Attribute="href" DisplayName="Get Attribute 'sonraki(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,196" sap2010:WorkflowViewState.IdRef="NGetAttributeGeneric`1_5" Result="[str_SonrakiSayfaLink]" ScopeIdentifier="7bec7b84-3c46-4f1e-90ee-ff42734449ee" Timeout="5" Version="V5">
+                                                        <uix:NGetAttributeGeneric.Target>
+                                                          <uix:TargetAnchorable BrowserURL="forum.donanimhaber.com/clio-iii-sahipleri-ve-sevenleri-bilgi-paylasim-platformu--7040677" CVScreenId="3f430ff8-fd71-4951-996f-6bfa93060f17" CvElementArea="1771, 618, 68, 20" CvTextArea="1778, 622, 44, 11" CvTextArgument="sonraki" CvType="Button" DesignTimeRectangle="1773, 620, 66, 16" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='sonraki ' tag='A' /&gt;" Guid="39d23762-853f-4ef2-b22d-5bdc638ada3d" InformativeScreenshot="9b2467d56bcf108e41d3e371a9d9f993.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='* | DonanımHaber Forum*' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                                                        </uix:NGetAttributeGeneric.Target>
+                                                      </uix:NGetAttributeGeneric>
+                                                      <uix:NGoToUrl DisplayName="Go To URL - " sap:VirtualizedContainerService.HintSize="416,123" sap2010:WorkflowViewState.IdRef="NGoToUrl_4" ScopeIdentifier="7bec7b84-3c46-4f1e-90ee-ff42734449ee" Url="[&quot;https://forum.donanimhaber.com/&quot;+str_SonrakiSayfaLink]" Version="V5" />
+                                                      <Delay Duration="00:00:01" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="Delay_8">
+                                                        <sap:WorkflowViewStateService.ViewState>
+                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                          </scg:Dictionary>
+                                                        </sap:WorkflowViewStateService.ViewState>
+                                                      </Delay>
+                                                      <uix:NGetUrl CurrentUrl="[str_URL]" DisplayName="Get URL" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="NGetUrl_3" ScopeIdentifier="7bec7b84-3c46-4f1e-90ee-ff42734449ee" Version="V5" WaitForReady="[UiPath.UIAutomationNext.Enums.NWaitForReady.Interactive]" />
+                                                    </Sequence>
+                                                  </If.Then>
+                                                  <If.Else>
+                                                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,226" sap2010:WorkflowViewState.IdRef="Sequence_56">
+                                                      <sap:WorkflowViewStateService.ViewState>
+                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                        </scg:Dictionary>
+                                                      </sap:WorkflowViewStateService.ViewState>
+                                                      <Assign sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="Assign_16">
+                                                        <Assign.To>
+                                                          <OutArgument x:TypeArguments="x:Boolean">[bool_SonrakiVar]</OutArgument>
+                                                        </Assign.To>
+                                                        <Assign.Value>
+                                                          <InArgument x:TypeArguments="x:Boolean">[False]</InArgument>
+                                                        </Assign.Value>
+                                                      </Assign>
+                                                    </Sequence>
+                                                  </If.Else>
+                                                </If>
+                                              </Sequence>
+                                            </ui:CommentOut.Body>
+                                          </ui:CommentOut>
+                                        </Sequence>
+                                      </ui:InterruptibleWhile.Body>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:InterruptibleWhile>
+                                    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="558,57" sap2010:WorkflowViewState.IdRef="CommentOut_9">
+                                      <ui:CommentOut.Body>
+                                        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="484,527" sap2010:WorkflowViewState.IdRef="Sequence_52">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <Sequence DisplayName="Find Child" sap:VirtualizedContainerService.HintSize="450,467" sap2010:WorkflowViewState.IdRef="Sequence_51">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <ui:InvokeCode ContinueOnError="{x:Null}" Code="Dim metin As String = in_HamMetin&#xA;&#xA;' 1. &quot;x kullanıcısına yanıt&quot; Öneki Temizliği (image_04c2be satır 3, 5, 6 için)&#xA;' Satırın başındaki kullanıcı adını ve &quot;kullanıcısına yanıt&quot; ibaresini siler.&#xA;metin = System.Text.RegularExpressions.Regex.Replace(metin, &quot;(?i)^.*?kullanıcısına yanıt\s*&quot;, &quot;&quot;)&#xA;' 2. Metin Bazlı Alıntı (Quote) Başlığı Temizliği (image_04c2be satır 25, 34 için)&#xA;' 3. HTML Etiketlerini ve Bloklarını Temizle (Eğer veri HTML gelirse)&#xA;metin = System.Text.RegularExpressions.Regex.Replace(metin, &quot;(?s)&lt;span class=&quot;&quot;info&quot;&quot;&gt;.*?&lt;/span&gt;&quot;, &quot;&quot;)&#xA;metin = System.Text.RegularExpressions.Regex.Replace(metin, &quot;&lt;.*?&gt;&quot;, &quot;&quot;)&#xA;&#xA;' 4. Standart Temizlik (Link, Etiket, Boşluk)&#xA;metin = System.Text.RegularExpressions.Regex.Replace(metin, &quot;(http|https)://\S+&quot;, &quot;&quot;)&#xA;metin = System.Text.RegularExpressions.Regex.Replace(metin, &quot;@\w+&quot;, &quot;&quot;)&#xA;metin = System.Net.WebUtility.HtmlDecode(metin)&#xA;out_TemizMetin = System.Text.RegularExpressions.Regex.Replace(metin, &quot;\s+&quot;, &quot; &quot;).Trim()" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="416,197" sap2010:WorkflowViewState.IdRef="InvokeCode_2">
+                                              <ui:InvokeCode.Arguments>
+                                                <InOutArgument x:TypeArguments="sd:DataTable" x:Key="dt_Yorumlar">[dt_Yorumlar]</InOutArgument>
+                                                <InOutArgument x:TypeArguments="sd:DataTable" x:Key="dt_TumYorumlar">[dt_TumYorumlar]</InOutArgument>
+                                                <InArgument x:TypeArguments="x:String" x:Key="in_HamMetin">[str_HamYorum]</InArgument>
+                                                <OutArgument x:TypeArguments="x:String" x:Key="out_TemizMetin">[str_TemizYorum]</OutArgument>
+                                              </ui:InvokeCode.Arguments>
+                                            </ui:InvokeCode>
+                                            <ui:FindChildren Children="[col_Tarihler]" DisplayName="Find Children 'DIV'" Filter="&lt;webctrl tag='DIV' class='icerik' /&gt;" sap:VirtualizedContainerService.HintSize="416,139" sap2010:WorkflowViewState.IdRef="FindChildren_2" Scope="FIND_DESCENDANTS">
+                                              <ui:FindChildren.Target>
+                                                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="9b79504f-1801-4d01-aa5d-a3f780a2f790" InformativeScreenshot="604738adc444ecf116a8af26a6978155" Selector="&lt;webctrl css-selector='body&amp;gt;main&amp;gt;div&amp;gt;div' idx='9' tag='DIV' /&gt;">
+                                                  <ui:Target.TimeoutMS>
+                                                    <InArgument x:TypeArguments="x:Int32" />
+                                                  </ui:Target.TimeoutMS>
+                                                  <ui:Target.WaitForReady>
+                                                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                                                  </ui:Target.WaitForReady>
+                                                </ui:Target>
+                                              </ui:FindChildren.Target>
+                                            </ui:FindChildren>
+                                            <ui:ForEach x:TypeArguments="ui:UiElement" CurrentIndex="{x:Null}" DisplayName="For Each currentUiElement" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[col_Tarihler]">
+                                              <ui:ForEach.Body>
+                                                <ActivityAction x:TypeArguments="ui:UiElement">
+                                                  <ActivityAction.Argument>
+                                                    <DelegateInArgument x:TypeArguments="ui:UiElement" Name="currentUiElement" />
+                                                  </ActivityAction.Argument>
+                                                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,419" sap2010:WorkflowViewState.IdRef="Sequence_47">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                    <uix:NGetAttributeGeneric x:TypeArguments="x:String" Attribute="innerHtml" DisplayName="Get Attribute" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,185" sap2010:WorkflowViewState.IdRef="NGetAttributeGeneric`1_1" InUiElement="[currentUiElement]" Result="[yorumAttr]" ScopeIdentifier="7bec7b84-3c46-4f1e-90ee-ff42734449ee" Version="V5" />
+                                                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,170" sap2010:WorkflowViewState.IdRef="LogMessage_4" Message="[yorumAttr]" />
+                                                  </Sequence>
+                                                </ActivityAction>
+                                              </ui:ForEach.Body>
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                            </ui:ForEach>
+                                          </Sequence>
+                                        </Sequence>
+                                      </ui:CommentOut.Body>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:CommentOut>
+                                    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="558,48" sap2010:WorkflowViewState.IdRef="CommentOut_10">
+                                      <ui:CommentOut.Body>
+                                        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="522,1512" sap2010:WorkflowViewState.IdRef="Sequence_53">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt_Yorumlar]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="488,1181" sap2010:WorkflowViewState.IdRef="ForEachRow_5">
+                                            <ui:ForEachRow.Body>
+                                              <ActivityAction x:TypeArguments="sd:DataRow">
+                                                <ActivityAction.Argument>
+                                                  <DelegateInArgument x:TypeArguments="sd:DataRow" Name="row" />
+                                                </ActivityAction.Argument>
+                                                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="486,999" sap2010:WorkflowViewState.IdRef="Sequence_29">
+                                                  <Sequence.Variables>
+                                                    <Variable x:TypeArguments="x:String" Name="str_SadeceID" />
+                                                    <Variable x:TypeArguments="x:String" Name="str_HamHTML" />
+                                                  </Sequence.Variables>
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <ui:Replace DisplayName="Replace Matching Patterns" sap:VirtualizedContainerService.HintSize="452,61" sap2010:WorkflowViewState.IdRef="Replace_1" Input="[str_TemizYorum]" IsBuilderTabModified="False" Pattern="Abone Ol" RegexOption="IgnoreCase, Compiled" Result="[str_TemizYorum]">
+                                                    <ui:Replace.Replacement>
+                                                      <InArgument x:TypeArguments="x:String">
+                                                        <Literal x:TypeArguments="x:String" Value="" />
+                                                      </InArgument>
+                                                    </ui:Replace.Replacement>
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </ui:Replace>
+                                                  <ui:Replace DisplayName="Replace Matching Patterns" sap:VirtualizedContainerService.HintSize="452,61" sap2010:WorkflowViewState.IdRef="Replace_3" Input="[str_TemizYorum]" IsBuilderTabModified="False" Pattern="Kaynak" RegexOption="IgnoreCase, Compiled" Result="[str_TemizYorum]">
+                                                    <ui:Replace.Replacement>
+                                                      <InArgument x:TypeArguments="x:String">
+                                                        <Literal x:TypeArguments="x:String" Value="" />
+                                                      </InArgument>
+                                                    </ui:Replace.Replacement>
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </ui:Replace>
+                                                  <ui:Replace DisplayName="Replace Matching Patterns" sap:VirtualizedContainerService.HintSize="452,61" sap2010:WorkflowViewState.IdRef="Replace_2" Input="[str_TemizYorum]" IsBuilderTabModified="False" Pattern="ANASAYFA GÖRÜNÜMÜNE GEÇ" RegexOption="IgnoreCase, Compiled" Result="[str_TemizYorum]">
+                                                    <ui:Replace.Replacement>
+                                                      <InArgument x:TypeArguments="x:String">
+                                                        <Literal x:TypeArguments="x:String" Value="" />
+                                                      </InArgument>
+                                                    </ui:Replace.Replacement>
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </ui:Replace>
+                                                  <ui:Replace DisplayName="Replace Matching Patterns" sap:VirtualizedContainerService.HintSize="452,61" sap2010:WorkflowViewState.IdRef="Replace_4" Input="[str_TemizYorum]" IsBuilderTabModified="False" Pattern="Videoyu Göremiyorum" RegexOption="IgnoreCase, Compiled" Result="[str_TemizYorum]">
+                                                    <ui:Replace.Replacement>
+                                                      <InArgument x:TypeArguments="x:String">
+                                                        <Literal x:TypeArguments="x:String" Value="" />
+                                                      </InArgument>
+                                                    </ui:Replace.Replacement>
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </ui:Replace>
+                                                  <ui:Replace DisplayName="Replace Matching Patterns" sap:VirtualizedContainerService.HintSize="452,61" sap2010:WorkflowViewState.IdRef="Replace_5" Input="[str_TemizYorum]" IsBuilderTabModified="False" Pattern="Alıntıları Göster" RegexOption="IgnoreCase, Compiled" Result="[str_TemizYorum]">
+                                                    <ui:Replace.Replacement>
+                                                      <InArgument x:TypeArguments="x:String">
+                                                        <Literal x:TypeArguments="x:String" Value="" />
+                                                      </InArgument>
+                                                    </ui:Replace.Replacement>
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </ui:Replace>
+                                                  <ui:Replace DisplayName="Replace Matching Patterns" sap:VirtualizedContainerService.HintSize="452,61" sap2010:WorkflowViewState.IdRef="Replace_6" Input="[str_TemizYorum]" IsBuilderTabModified="False" Pattern="Bu mesaj silindi" RegexOption="IgnoreCase, Compiled" Result="[str_TemizYorum]">
+                                                    <ui:Replace.Replacement>
+                                                      <InArgument x:TypeArguments="x:String">
+                                                        <Literal x:TypeArguments="x:String" Value="" />
+                                                      </InArgument>
+                                                    </ui:Replace.Replacement>
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </ui:Replace>
+                                                  <If Condition="[str_TemizYorum.Length &gt;= 50 And str_TemizYorum.Length &lt;= 1500]" sap:VirtualizedContainerService.HintSize="452,569" sap2010:WorkflowViewState.IdRef="If_5">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                    <If.Then>
+                                                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,341" sap2010:WorkflowViewState.IdRef="Sequence_34">
+                                                        <sap:WorkflowViewStateService.ViewState>
+                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                          </scg:Dictionary>
+                                                        </sap:WorkflowViewStateService.ViewState>
+                                                        <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[{CurrentRow(&quot;AracAdi&quot;).ToString, str_Baslik,  str_TemizYorum, str_TemizTarih}]" DataTable="[dt_TumYorumlar]" DisplayName="Add Data Row" sap:VirtualizedContainerService.HintSize="416,225" sap2010:WorkflowViewState.IdRef="AddDataRow_1" />
+                                                        <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,52" sap2010:WorkflowViewState.IdRef="LogMessage_3" Message="[str_TemizYorum]">
+                                                          <sap:WorkflowViewStateService.ViewState>
+                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                            </scg:Dictionary>
+                                                          </sap:WorkflowViewStateService.ViewState>
+                                                        </ui:LogMessage>
+                                                      </Sequence>
+                                                    </If.Then>
+                                                    <If.Else>
+                                                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,94" sap2010:WorkflowViewState.IdRef="Sequence_35">
+                                                        <sap:WorkflowViewStateService.ViewState>
+                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                          </scg:Dictionary>
+                                                        </sap:WorkflowViewStateService.ViewState>
+                                                      </Sequence>
+                                                    </If.Else>
+                                                  </If>
+                                                </Sequence>
+                                              </ActivityAction>
+                                            </ui:ForEachRow.Body>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </ui:ForEachRow>
+                                          <ui:AppendCsvFile Delimitator="Semicolon" DisplayName="Append to CSV" FilePath="C:/Users/berke/Documents/UiPath/ForumScrapper_DonanimHaber/DonanimHaber_Yorumlar.csv" sap:VirtualizedContainerService.HintSize="488,167" sap2010:WorkflowViewState.IdRef="AppendCsvFile_2">
+                                            <ui:AppendCsvFile.DataTable>
+                                              <InArgument x:TypeArguments="sd:DataTable">
+                                                <VisualBasicValue x:TypeArguments="sd:DataTable" ExpressionText="dt_TumYorumlar" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_1" />
+                                              </InArgument>
+                                            </ui:AppendCsvFile.DataTable>
+                                          </ui:AppendCsvFile>
+                                          <ui:ClearDataTable DataTable="[dt_TumYorumlar]" DisplayName="Clear Data Table" sap:VirtualizedContainerService.HintSize="488,104" sap2010:WorkflowViewState.IdRef="ClearDataTable_2" />
+                                        </Sequence>
+                                      </ui:CommentOut.Body>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:CommentOut>
+                                  </Sequence>
+                                </If.Then>
+                                <If.Else>
+                                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="592,108" sap2010:WorkflowViewState.IdRef="Sequence_23">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ui:Continue sap:VirtualizedContainerService.HintSize="558,48" sap2010:WorkflowViewState.IdRef="Continue_1" />
+                                  </Sequence>
+                                </If.Else>
+                              </If>
+                              <Delay Duration="00:00:01" sap:VirtualizedContainerService.HintSize="594,48" sap2010:WorkflowViewState.IdRef="Delay_4">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Delay>
+                            </Sequence>
+                          </ActivityAction>
+                        </ui:ForEachRow.Body>
+                        <ui:ForEachRow.DataTable>
+                          <InArgument x:TypeArguments="sd:DataTable">
+                            <VisualBasicValue x:TypeArguments="sd:DataTable" ExpressionText="dt_ForumLinkler" sap2010:WorkflowViewState.IdRef="VisualBasicValue`1_1" />
+                          </InArgument>
+                        </ui:ForEachRow.DataTable>
+                      </ui:ForEachRow>
+                      <uix:NGoToUrl DisplayName="Go To URL - donanimhaber.com" sap:VirtualizedContainerService.HintSize="630,123" sap2010:WorkflowViewState.IdRef="NGoToUrl_1" ScopeIdentifier="7bec7b84-3c46-4f1e-90ee-ff42734449ee" Url="https://forum.donanimhaber.com/" Version="V5" />
+                      <Delay Duration="00:00:01" sap:VirtualizedContainerService.HintSize="630,48" sap2010:WorkflowViewState.IdRef="Delay_2">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Delay>
+                    </Sequence>
+                  </ActivityAction>
+                </ui:ForEachRow.Body>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </ui:ForEachRow>
+              <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="666,48" sap2010:WorkflowViewState.IdRef="CommentOut_5">
+                <ui:CommentOut.Body>
+                  <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,108" sap2010:WorkflowViewState.IdRef="Sequence_33">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:AppendWriteCsvFile PathResource="{x:Null}" AddHeaders="True" CsvAction="Write" DataTable="[dt_TumYorumlar]" Delimitator="Semicolon" DelimitatorForViewModel="Semicolon" DisplayName="Write CSV" FilePath="C:/Users/berke/Documents/UiPath/ForumScrapper_DonanimHaber/DonanımHaber_Araclar.csv" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="AppendWriteCsvFile_1" ShouldQuote="True">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </ui:AppendWriteCsvFile>
+                  </Sequence>
+                </ui:CommentOut.Body>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </ui:CommentOut>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.OCREngine>
+          <ActivityFunc x:TypeArguments="sd1:Image, scg:IEnumerable(scg:KeyValuePair(sd2:Rectangle, x:String))">
+            <ActivityFunc.Argument>
+              <DelegateInArgument x:TypeArguments="sd1:Image" Name="Image" />
+            </ActivityFunc.Argument>
+          </ActivityFunc>
+        </uix:NApplicationCard.OCREngine>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="-8, -8, 1936, 1048" BrowserType="Chrome" ContentHash="AMy_j-8G2Eez6EGQFALQgA" IconBase64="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" InformativeScreenshot="7fcf7f3f061fe50688e9ae9d6220200b.jpg" Reference="NmSIUrLojE-ejDvPPHo23Q/prU-iyjpI0O_to5t6iMSqQ" Selector="&lt;html app='chrome.exe' title='DonanımHaber Forum' /&gt;" Url="https://forum.donanimhaber.com/" Version="V2">
+            <uix:TargetApp.Arguments>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.Arguments>
+            <uix:TargetApp.WorkingDirectory>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.WorkingDirectory>
+          </uix:TargetApp>
+        </uix:NApplicationCard.TargetApp>
+      </uix:NApplicationCard>
+    </Sequence>
+  </Sequence>
+</Activity>

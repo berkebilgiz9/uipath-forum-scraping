@@ -1,0 +1,304 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="YorumlarTopla" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="YorumlarTopla_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd2="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.CSV.Activities</x:String>
+      <x:String>UiPath.CSV</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable2</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="YorumlarTopla" sap:VirtualizedContainerService.HintSize="1331,2405" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap:VirtualizedContainerService.HintSize="592,2382" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="sd2:DataTable" Name="dt_ForumBaslik" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome DonanımHaber Forum" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="558,2299" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="7c216627-3912-428b-9def-25d57d3fb2e6" Version="V2">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="556,2105" sap2010:WorkflowViewState.IdRef="Sequence_3">
+              <Sequence.Variables>
+                <Variable x:TypeArguments="sd2:DataTable" Name="dt_TumYorumlar" />
+                <Variable x:TypeArguments="sd2:DataTable" Default="[New System.Data.DataTable]" Name="dt_Yorumlar" />
+                <Variable x:TypeArguments="sd2:DataTable" Name="dt_Araclar" />
+                <Variable x:TypeArguments="sd2:DataTable" Name="ExtractDataTable" />
+                <Variable x:TypeArguments="sd2:DataTable" Name="dt_ForumLinkler" />
+              </Sequence.Variables>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="YorumTopla'yı Cagırma" sap:VirtualizedContainerService.HintSize="522,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Main.xaml">
+                <ui:InvokeWorkflowFile.Arguments>
+                  <OutArgument x:TypeArguments="sd2:DataTable" x:Key="dt_Araclar">[dt_Araclar]</OutArgument>
+                  <OutArgument x:TypeArguments="sd2:DataTable" x:Key="dt_ForumLinkler">[dt_ForumLinkler]</OutArgument>
+                </ui:InvokeWorkflowFile.Arguments>
+              </ui:InvokeWorkflowFile>
+              <ui:BuildDataTable DataTable="[dt_TumYorumlar]" DisplayName="Build Data Table" sap:VirtualizedContainerService.HintSize="522,92" sap2010:WorkflowViewState.IdRef="BuildDataTable_1" TableInfo="&lt;NewDataSet&gt;&#xA;  &lt;xs:schema id=&quot;NewDataSet&quot; xmlns=&quot;&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot;&gt;&#xA;    &lt;xs:element name=&quot;NewDataSet&quot; msdata:IsDataSet=&quot;true&quot; msdata:MainDataTable=&quot;TableName&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xA;      &lt;xs:complexType&gt;&#xA;        &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xA;          &lt;xs:element name=&quot;TableName&quot;&gt;&#xA;            &lt;xs:complexType&gt;&#xA;              &lt;xs:sequence&gt;&#xA;                &lt;xs:element name=&quot;AracAdi&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Yorum&quot; msdata:Caption=&quot;&quot; minOccurs=&quot;0&quot;&gt;&#xA;                  &lt;xs:simpleType&gt;&#xA;                    &lt;xs:restriction base=&quot;xs:string&quot;&gt;&#xA;                      &lt;xs:maxLength value=&quot;200&quot; /&gt;&#xA;                    &lt;/xs:restriction&gt;&#xA;                  &lt;/xs:simpleType&gt;&#xA;                &lt;/xs:element&gt;&#xA;                &lt;xs:element name=&quot;Tarih&quot; msdata:Caption=&quot;&quot; minOccurs=&quot;0&quot;&gt;&#xA;                  &lt;xs:simpleType&gt;&#xA;                    &lt;xs:restriction base=&quot;xs:string&quot;&gt;&#xA;                      &lt;xs:maxLength value=&quot;100&quot; /&gt;&#xA;                    &lt;/xs:restriction&gt;&#xA;                  &lt;/xs:simpleType&gt;&#xA;                &lt;/xs:element&gt;&#xA;              &lt;/xs:sequence&gt;&#xA;            &lt;/xs:complexType&gt;&#xA;          &lt;/xs:element&gt;&#xA;        &lt;/xs:choice&gt;&#xA;      &lt;/xs:complexType&gt;&#xA;    &lt;/xs:element&gt;&#xA;  &lt;/xs:schema&gt;&#xA;&lt;/NewDataSet&gt;" />
+              <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt_ForumLinkler]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="522,1315" sap2010:WorkflowViewState.IdRef="ForEachRow_2">
+                <ui:ForEachRow.Body>
+                  <ActivityAction x:TypeArguments="sd2:DataRow">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="sd2:DataRow" Name="Row" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="520,1133" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="486,57" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                        <ui:CommentOut.Body>
+                          <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,108" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
+                              <ueab:ExcelProcessScopeX.Body>
+                                <ActivityAction x:TypeArguments="ui:IExcelProcess">
+                                  <ActivityAction.Argument>
+                                    <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+                                  </ActivityAction.Argument>
+                                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="546,626" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="512,562" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="[&quot;C:/Users/berke/Documents/UiPath/ForumScrapper_DonanimHaber/AracBasliklar/&quot;+row(&quot;AracAdi&quot;).ToString+&quot;_ForumBasliklar.xlsx&quot;]">
+                                      <ueab:ExcelApplicationCard.Body>
+                                        <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                                          <ActivityAction.Argument>
+                                            <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                                          </ActivityAction.Argument>
+                                          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="478,262" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <ueab:ReadRangeX DisplayName="Read Range" sap:VirtualizedContainerService.HintSize="444,198" sap2010:WorkflowViewState.IdRef="ReadRangeX_1" Range="[Excel.Sheet(&quot;Forum Başlıklar&quot;)]" SaveTo="[dt_ForumBaslik]" />
+                                          </Sequence>
+                                        </ActivityAction>
+                                      </ueab:ExcelApplicationCard.Body>
+                                    </ueab:ExcelApplicationCard>
+                                  </Sequence>
+                                </ActivityAction>
+                              </ueab:ExcelProcessScopeX.Body>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </ueab:ExcelProcessScopeX>
+                          </Sequence>
+                        </ui:CommentOut.Body>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </ui:CommentOut>
+                      <uix:NGoToUrl DisplayName="Go To URL - " sap:VirtualizedContainerService.HintSize="486,123" sap2010:WorkflowViewState.IdRef="NGoToUrl_1" ScopeIdentifier="7c216627-3912-428b-9def-25d57d3fb2e6" Url="[Row(&quot;BaslikUrl&quot;).ToString]" Version="V5" />
+                      <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[dt_Yorumlar]" DisplayName="Extract Table Data 'UL'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Yorum'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='Tarih'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;row exact='1'&gt;&lt;webctrl tag='li' /&gt;&lt;webctrl tag='article' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;/row&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='li' /&gt;&lt;webctrl tag='article' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='section' idx='1' /&gt;&lt;webctrl tag='table' idx='1' /&gt;&lt;webctrl tag='tbody' idx='1' /&gt;&lt;webctrl tag='tr' idx='1' /&gt;&lt;webctrl tag='td' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column1' attr='fulltext'&gt;&lt;webctrl tag='li' /&gt;&lt;webctrl tag='article' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='aside' idx='1' /&gt;&lt;webctrl tag='span' idx='1' /&gt;&lt;webctrl tag='span' idx='1' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;webctrl tag='time' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="486,143" sap2010:WorkflowViewState.IdRef="NExtractData_4" InteractionMode="DebuggerApi" LimitExtractionTo="None" MaximumResults="3" ScopeIdentifier="7c216627-3912-428b-9def-25d57d3fb2e6" Version="V5">
+                        <uix:NExtractData.Target>
+                          <uix:TargetAnchorable BrowserURL="https://forum.donanimhaber.com/fiat-egea-cross-ana-konu--147477748" DesignTimeRectangle="56, 682, 1599, 7112" ElementType="List" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;section&amp;gt;ul' tag='UL' /&gt;" Guid="16dd9e21-8aab-47ab-966c-8101ac574863" InformativeScreenshot="ac8be6891105942c768a56ccbf645d7f.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='FIAT EGEA CROSS (ANA KONU) | DonanımHaber Forum' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                        </uix:NExtractData.Target>
+                      </uix:NExtractData>
+                      <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="486,305" sap2010:WorkflowViewState.IdRef="CommentOut_3">
+                        <ui:CommentOut.Body>
+                          <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,194" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[dt_Yorumlar]" DisplayName="Extract Table Data 'UL'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Yorum'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='Tarih'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataNextLink' /&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;row exact='1'&gt;&lt;webctrl tag='li' /&gt;&lt;webctrl tag='article' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;/row&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='li' /&gt;&lt;webctrl tag='article' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='section' idx='1' /&gt;&lt;webctrl tag='table' idx='1' /&gt;&lt;webctrl tag='tbody' idx='1' /&gt;&lt;webctrl tag='tr' idx='1' /&gt;&lt;webctrl tag='td' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column1' attr='fulltext'&gt;&lt;webctrl tag='li' /&gt;&lt;webctrl tag='article' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='aside' idx='1' /&gt;&lt;webctrl tag='span' idx='1' /&gt;&lt;webctrl tag='span' idx='1' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;webctrl tag='time' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,134" sap2010:WorkflowViewState.IdRef="NExtractData_3" InteractionMode="DebuggerApi" LimitExtractionTo="None" MaximumResults="3" ScopeIdentifier="7c216627-3912-428b-9def-25d57d3fb2e6" Version="V5">
+                              <uix:NExtractData.NextLink>
+                                <uix:TargetAnchorable BrowserURL="forum.donanimhaber.com/fiat-egea-cross-ana-konu--147477748" CVScreenId="e6cc92d4-c61b-46ad-beac-88d4870d42c5" CvElementArea="1622, 671, 55, 17" CvType="InputBox" DesignTimeRectangle="1624, 673, 52, 13" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='sonraki ' parentid='contentdiv' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='sonraki ' parentid='contentdiv' tag='A' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='sonraki' /&gt;" Guid="97a1c561-78e3-4225-ad61-81f9a75dcbfb" ScopeSelectorArgument="&lt;html app='chrome.exe' title='FIAT EGEA CROSS (ANA KONU) » Sayfa 8 - 82' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                  <uix:TargetAnchorable.PointOffset>
+                                    <uix:PointOffset X="0" Y="0" />
+                                  </uix:TargetAnchorable.PointOffset>
+                                </uix:TargetAnchorable>
+                              </uix:NExtractData.NextLink>
+                              <uix:NExtractData.Target>
+                                <uix:TargetAnchorable BrowserURL="https://forum.donanimhaber.com/fiat-egea-cross-ana-konu--147477748" DesignTimeRectangle="56, 564, 1641, 5577" ElementType="List" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;section&amp;gt;ul' tag='UL' /&gt;" Guid="2aa3956a-c873-4375-adbc-7026c00ab9a2" InformativeScreenshot="ac8be6891105942c768a56ccbf645d7f.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='FIAT EGEA CROSS (ANA KONU) | DonanımHaber Forum' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                              </uix:NExtractData.Target>
+                            </uix:NExtractData>
+                          </Sequence>
+                        </ui:CommentOut.Body>
+                      </ui:CommentOut>
+                      <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt_Yorumlar]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="486,445" sap2010:WorkflowViewState.IdRef="ForEachRow_3">
+                        <ui:ForEachRow.Body>
+                          <ActivityAction x:TypeArguments="sd2:DataRow">
+                            <ActivityAction.Argument>
+                              <DelegateInArgument x:TypeArguments="sd2:DataRow" Name="row" />
+                            </ActivityAction.Argument>
+                            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,272" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[{Row(&quot;AracAdi&quot;).ToString, row(0).ToString, row(1).ToString}]" DataTable="[dt_TumYorumlar]" DisplayName="Add Data Row" sap:VirtualizedContainerService.HintSize="416,212" sap2010:WorkflowViewState.IdRef="AddDataRow_1" />
+                            </Sequence>
+                          </ActivityAction>
+                        </ui:ForEachRow.Body>
+                      </ui:ForEachRow>
+                    </Sequence>
+                  </ActivityAction>
+                </ui:ForEachRow.Body>
+              </ui:ForEachRow>
+              <ui:InvokeCode ContinueOnError="{x:Null}" Code="' Silinecek satırları listeleme&#xA;Dim silinecekler As New List(Of DataRow)&#xA;&#xA;For Each CurrentRow As DataRow In dt_TumYorumlar.Rows&#xA;    ' 1. Regex ile temizlik (&lt; &gt; arası ve boşluklar)&#xA;    Dim hamMetin As String = CurrentRow(&quot;Yorum&quot;).ToString()&#xA;    Dim temizMetin As String = System.Text.RegularExpressions.Regex.Replace(hamMetin, &quot;&lt;.*?&gt;&quot;, &quot;&quot;).Trim()&#xA;    &#xA;    ' 2. Uzunluk kontrolü ve Filtreleme&#xA;    If temizMetin.Length &lt; 40 Then&#xA;        silinecekler.Add(CurrentRow)&#xA;    Else&#xA;        CurrentRow(&quot;Yorum&quot;) = temizMetin&#xA;    End If&#xA;Next&#xA;&#xA;' 3. Gereksizleri topluca kaldırma&#xA;For Each r As DataRow In silinecekler&#xA;    dt_TumYorumlar.Rows.Remove(r)&#xA;Next" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="522,197" sap2010:WorkflowViewState.IdRef="InvokeCode_1">
+                <ui:InvokeCode.Arguments>
+                  <InOutArgument x:TypeArguments="sd2:DataTable" x:Key="dt_Yorumlar">[dt_Yorumlar]</InOutArgument>
+                  <InOutArgument x:TypeArguments="sd2:DataTable" x:Key="dt_TumYorumlar">[dt_TumYorumlar]</InOutArgument>
+                </ui:InvokeCode.Arguments>
+              </ui:InvokeCode>
+              <ui:AppendWriteCsvFile PathResource="{x:Null}" AddHeaders="True" CsvAction="Write" DataTable="[dt_TumYorumlar]" Delimitator="Semicolon" DelimitatorForViewModel="Semicolon" DisplayName="Write CSV" FilePath="C:/Users/berke/OneDrive/Belgeler/UiPath/ForumScrapper_DonanimHaber/DonanımHaber_Araclar.csv" sap:VirtualizedContainerService.HintSize="522,264" sap2010:WorkflowViewState.IdRef="AppendWriteCsvFile_1" ShouldQuote="True" />
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.OCREngine>
+          <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+            <ActivityFunc.Argument>
+              <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+            </ActivityFunc.Argument>
+          </ActivityFunc>
+        </uix:NApplicationCard.OCREngine>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="-8, -8, 1936, 1048" BrowserType="Chrome" ContentHash="AMy_j-8G2Eez6EGQFALQgA" IconBase64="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" InformativeScreenshot="7fcf7f3f061fe50688e9ae9d6220200b.jpg" Reference="NmSIUrLojE-ejDvPPHo23Q/prU-iyjpI0O_to5t6iMSqQ" Selector="&lt;html app='chrome.exe' title='DonanımHaber Forum' /&gt;" Url="https://forum.donanimhaber.com/" Version="V2">
+            <uix:TargetApp.Arguments>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.Arguments>
+            <uix:TargetApp.WorkingDirectory>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.WorkingDirectory>
+          </uix:TargetApp>
+        </uix:NApplicationCard.TargetApp>
+      </uix:NApplicationCard>
+    </Sequence>
+  </Sequence>
+</Activity>

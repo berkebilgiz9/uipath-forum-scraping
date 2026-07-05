@@ -1,0 +1,6 @@
+{
+  "Name": "ForumScrapper_DonanimHaber",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
